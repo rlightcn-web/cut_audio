@@ -8,7 +8,7 @@
 - 解析索尼ICD-PX470原生 `.tmk` 标记文件，自动提取时间戳 
 - 生成连续切割区间（0s → 首个标记 → 下一个标记 → 结尾）
 - 支持 MP3/WAV/M4A/FLAC 等主流音频格式
-- 打包版 EXE 内包含的是 GPL 版本的 FFmpeg 动态链接库，对应的源代码可从 FFmpeg 官网获取
+- 打包版 EXE 内包含的是 LGPL 版本的 FFmpeg 动态链接库，对应的源代码可从 FFmpeg 官网获取
 ---
 ##  方式一：使用已打包的 EXE
 1. 下载 `cut_audio.exe` 
